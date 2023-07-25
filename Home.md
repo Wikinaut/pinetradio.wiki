@@ -15,7 +15,7 @@ BHNT #89: camping hacks
 * **rpigpio**: debouncing is crappy 👎
 * **rpigpio**: pulse width modulation (PWM) is crappy 👎   
 PWM is needed for display dimming
-* now using **pigpio** as a system service (daemon) 👍👍
+* now using **[pigpio](http://abyz.me.uk/rpi/pigpio/)** as a system service (daemon) 👍👍
 
 #### System and connection
 * monitoring WiFi (radio signal strength RSS/RSSindication)
