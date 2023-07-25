@@ -14,7 +14,7 @@ A [Lightning Talk](https://en.wikipedia.org/wiki/Lightning_Talk) for _[Berlin Ha
 #### Input/output
 * **RPi.GPIO**: debouncing is not the only thing what is crappy 👎
 * **RPi.GPIO**: pulse width modulation (PWM) is also crappy 👎   
-PWM is needed for display dimming
+PWM is needed for LCD display dimming
 * now using **[pigpio](http://abyz.me.uk/rpi/pigpio/)** as a system service (daemon) 👍👍
 
 #### System and connection
