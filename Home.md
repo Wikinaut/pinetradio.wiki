@@ -28,4 +28,4 @@ PWM is needed for display dimming
 
 ### Further features
 
-* Now take your seat, a drink and let's move to the code and Readme!
+* Now take your seat, a drink and let's move to the code and [Readme](https://github.com/Wikinaut/pinetradio)!
