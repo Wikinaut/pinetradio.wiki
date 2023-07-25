@@ -23,7 +23,8 @@ PWM is needed for display dimming
   * restarting the player only
   * restarting the WiFi connection (WiFi stack) only
 * clean shutdown sequence (long keypress)
-* minimizing memory wear: disabled syslog; own debug logging goes to → RAM
+* minimizing memory wear and system load:  
+disabled syslog; own debug logging goes to → RAM
 
 ### Further features
 
