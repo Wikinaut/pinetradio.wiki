@@ -1,6 +1,7 @@
 ### Pinetradio - RaspberryPi Internetradio
-[Lightning Talk](https://en.wikipedia.org/wiki/Lightning_Talk) for [Berlin Hack and Tell](http://berlinhackandtell.rocks/) #89 at [c-base Berlin](https://c-base.org/) 25.07.2023<br>
-BHNT #89: camping hacks
+A [Lightning Talk](https://en.wikipedia.org/wiki/Lightning_Talk)  
+_[Berlin Hack and Tell](http://berlinhackandtell.rocks/) edition #89: camping hacks_  
+[c-base Berlin](https://c-base.org/) 25.07.2023<br>
 
 ### Interradio issues
 
