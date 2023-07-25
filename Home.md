@@ -28,4 +28,4 @@ disabled syslog; own debug logging goes to → RAM
 
 ### Further features
 
-* Now take your seat, a drink and let's move to the code and [Readme](https://github.com/Wikinaut/pinetradio)!
+* Let's move to the code and [Readme](https://github.com/Wikinaut/pinetradio)!
