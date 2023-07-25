@@ -26,4 +26,4 @@ BHNT #89: camping hacks
 
 ### Further features
 
-* Take your seat and let's move to the code and Readme!
+* Now take your seat, a drink and let's move to the code and Readme!
