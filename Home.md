@@ -7,7 +7,7 @@ BHNT #89: camping hacks
 * **Mopidy**: a server-client system, complicated & instable 👎
 * **PyRadio**: not bad, nice maintainer, but features were too difficult to add for me 👍
 * **Mplayer**: a dead project; very instable 👎
-* **mpv**: Python-wrapper available (libmpv-dev/python3-mpv) 👍👍
+* **[mpv](https://github.com/jaseg/python-mpv)**: Python-wrapper available (libmpv-dev/python3-mpv) 👍👍
 
 ### RaspberryPi issues
 
