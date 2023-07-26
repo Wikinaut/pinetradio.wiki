@@ -21,7 +21,7 @@ PWM is needed for LCD display (pseudo-)dimming
 * monitoring WiFi (radio signal strength RSS/RSSindication)
 * easy & quick ways of restarting:
   * restarting the player only (2-button press)
-  * restarting the WiFi connection (WiFi stack) only
+  * restarting the WiFi connection stack only
 * clean shutdown sequence (long keypress)
 * minimizing memory wear and system load:  
 disabled syslog; own debug logging goes to → RAM
