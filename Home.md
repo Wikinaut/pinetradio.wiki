@@ -5,8 +5,8 @@ A [Lightning Talk](https://en.wikipedia.org/wiki/Lightning_Talk) for [Berlin Hac
 ### Interradio issues
 
 * **Mopidy**: a server-client system, complicated & instable 👎
-* **PyRadio**: not bad; nice maintainer; adding further features was too difficult for me 👍
 * **Mplayer**: a dead project; very instable 👎
+* **PyRadio**: not bad; nice maintainer; adding further features was too difficult for me 👍
 * **[mpv](https://github.com/jaseg/python-mpv)**: Python-wrapper available (libmpv-dev/python3-mpv) 👍👍
 
 ### RaspberryPi issues
