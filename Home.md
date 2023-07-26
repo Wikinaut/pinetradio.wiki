@@ -5,7 +5,7 @@ A [Lightning Talk](https://en.wikipedia.org/wiki/Lightning_Talk) for _[Berlin Ha
 ### Interradio issues
 
 * **Mopidy**: a server-client system, complicated & instable 👎
-* **PyRadio**: not bad, nice maintainer, but features were too difficult to add for me 👍
+* **PyRadio**: not bad; nice maintainer; adding further features was too difficult for me 👍
 * **Mplayer**: a dead project; very instable 👎
 * **[mpv](https://github.com/jaseg/python-mpv)**: Python-wrapper available (libmpv-dev/python3-mpv) 👍👍
 
@@ -28,4 +28,4 @@ disabled syslog; own debug logging goes to → RAM
 
 ### Further features
 
-* Let's move to the code and [Readme](https://github.com/Wikinaut/pinetradio)!
+* See [readme and code](https://github.com/Wikinaut/pinetradio)!
