@@ -1,5 +1,5 @@
 ### _pinetradio_:<br>a RaspberryPi Zero Internetradio with Pirate Audio Line- or Amp-Out HAT and LCD-Display 
-A [Lightning Talk](https://en.wikipedia.org/wiki/Lightning_Talk) for _[Berlin Hack and Tell edition #89: camping hacks](https://berlinhackandtell.rocks/2023-07-25-no89-camping-hacks)_, [c-base Berlin](https://c-base.org/) 25.07.2023.
+A [Lightning Talk](https://en.wikipedia.org/wiki/Lightning_Talk) for [Berlin Hack and Tell edition #89: _camping hacks_](https://berlinhackandtell.rocks/2023-07-25-no89-camping-hacks), [c-base Berlin](https://c-base.org/) 25.07.2023.
 
 ### Why? Reinventing the wheel? No!
 ### Interradio issues
